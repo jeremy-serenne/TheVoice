@@ -1,1 +1,6 @@
 .env.local
+bin
+whisper.cpp-*
+.idea
+.DS_Store
+models

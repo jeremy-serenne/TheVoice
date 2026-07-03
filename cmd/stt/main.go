@@ -1,8 +1,9 @@
 package main
 
 import (
-	"github.com/rs/zerolog"
 	"os"
+
+	"github.com/rs/zerolog"
 )
 
 type Service struct {
@@ -12,9 +13,9 @@ type Service struct {
 func main() {
 	s := &Service{logger: zerolog.New(os.Stdout).With().Timestamp().Logger()}
 
-	result, err := s.VoiceToText("../assets/recherche-t2-voice.mp3", "../models/vosk-model-spk-0.4")
+	result, err := s.SpeechToText("samples/recherche-t2-voice.mp3", "models/ggml-medium.en.bin")
 	if err != nil {
-		s.logger.Error().Err(err).Msg("failed to run command")
+		s.logger.Err(err).Msg("failed to run command")
 		return
 	}
 
