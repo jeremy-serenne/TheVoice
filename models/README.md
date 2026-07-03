@@ -1,1 +1,1 @@
-Here are all the available models.
+You can download the models here: https://github.com/ggml-org/whisper.cpp/blob/master/bindings/go/README.md#building--testing
